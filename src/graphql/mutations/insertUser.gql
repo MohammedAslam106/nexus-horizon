@@ -1,0 +1,8 @@
+mutation InsertUser($name: String!, $email: String!, $password: String!, $role: enrolled_role!) {
+    insert_users_one(object: { name: $name, email: $email, password: $password, role: $role }) {
+        name
+        email
+        id
+        role
+    }
+}

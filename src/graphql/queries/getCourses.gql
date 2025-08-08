@@ -1,0 +1,10 @@
+query GetCourses{
+    courses{
+        id
+        title
+        description
+        level
+        created_at
+        updated_at
+    }
+}

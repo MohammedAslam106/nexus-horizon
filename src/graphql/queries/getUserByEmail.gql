@@ -1,0 +1,9 @@
+query GetUserByEmail($email: String!){
+    users(where: {email: {_eq: $email}}){
+        id
+        email
+        name
+        password
+        role
+    }
+}

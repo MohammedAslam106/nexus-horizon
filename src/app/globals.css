@@ -24,3 +24,20 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+@layer base{
+  button{
+    @apply hover:cursor-pointer
+  }
+
+  .beginner {
+    @apply bg-green-500 text-sm font-bold text-center text-white w-fit px-3 py-1 rounded-full;
+  }
+  .intermediate {
+    @apply bg-yellow-500 text-sm font-bold text-center text-white w-fit px-3 py-1 rounded-full;
+  }
+  .advanced {
+    @apply bg-red-500 text-sm font-bold text-center text-white w-fit px-3 py-1 rounded-full ;
+  }
+}

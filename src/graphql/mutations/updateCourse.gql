@@ -1,0 +1,12 @@
+mutation UpdateCourse($id:uuid!, $title:String!, $description:String!, $level:course_level!) {
+    update_courses(_set: {title: $title, description: $description, level: $level}, 
+    where: {id: {_eq: $id}}) {
+        affected_rows,
+        returning{
+            id
+            title
+            description
+            level
+        }
+    }
+}

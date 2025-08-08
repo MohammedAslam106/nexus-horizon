@@ -1,0 +1,7 @@
+mutation EnrollNewUser($course_id:uuid!, $user_id:uuid!, $role: enrolled_role!) {
+    insert_enrollments_one(object: { course_id: $course_id, user_id: $user_id, role: $role }) {
+        id
+        course_id
+        user_id
+    }
+}
