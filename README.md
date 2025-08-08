@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mini EdTech — Full Stack Developer Evaluation
 
-## Getting Started
+> Small EdTech learning platform where users can browse courses, view details, and enroll.  
+> Backend powered by **GraphQL + Hasura**, frontend built with **Next.js**, **TypeScript**, and **Tailwind CSS**.  
+> Authentication is mocked (client-side) for assessment purposes.
 
-First, run the development server:
+**Live demo:** https://nexus-horizon.vercel.app/ 
+**Repo:** https://github.com/MohammedAslam106/nexus-horizon
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
+- **Backend:** GraphQL + Hasura
+- **Database:** PostgreSQL
+- **Frontend:** Next.js + TypeScript + Tailwind CSS
+- **State Management:** Zustand (or React Context)
+- **Styling:** Tailwind CSS utility classes
+- **Deployment:** Vercel (frontend) + Hasura Cloud (backend)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
+- Browse all courses
+- View single course details
+- Enroll in a course
+- **Role-based UI:**
+  - **Student:** view content only
+  - **Professor:** view + edit content
+- Mock login stored in `localStorage`
+- Responsive UI with Tailwind CSS
 
-## Learn More
+# Local Setup
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/MohammedAslam106/nexus-horizon
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Navigate into the project directory**
+   ```bash
+   cd nexus-horizon
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Create a .env file in the root directory and include the following variable names:**
+   ```bash
+   NEXT_PUBLIC_GRAPHQL_ENDPOINT=<your-hasura-graphql-endpoint>
+   HASURA_ADMIN_SECRET=<your-hasura-admin-secret>
+   TOKEN_SECRET=<Token Secret For JWT Encoding>
 
-## Deploy on Vercel
+4. **Install dependencies**
+   ```bash
+   npm install
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+5. **Pull GraphQL queries**
+   ```bash
+   npm run codegen
+   
+6. **Run the development server**
+   ```bash
+   npm run dev
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+7. **Open the app in your browser:**
+   ```bash
+   localhost:3000
+
+
+  
